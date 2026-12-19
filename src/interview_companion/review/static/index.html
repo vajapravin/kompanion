@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Interview Companion — Review</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Interview Companion</h1>
+    <div id="session-picker-wrap">
+      <select id="session-select"></select>
+      <a id="export-json" class="btn" href="#">JSON</a>
+      <a id="export-html" class="btn" href="#">HTML</a>
+      <a id="export-wb" class="btn" href="#">Workbook</a>
+      <button id="toggle-data-sent" class="btn">Data sent</button>
+    </div>
+  </header>
+  <div class="banner">Scores are AI estimates for mock-interview practice only — not for hiring decisions.</div>
+  <main>
+    <section id="summary" class="card"></section>
+    <section id="video-card" class="card hidden">
+      <video id="player" controls preload="metadata"></video>
+    </section>
+    <section id="data-sent-card" class="card hidden">
+      <h3>Exact data sent to Claude API (audit log)</h3>
+      <pre id="data-sent-pre"></pre>
+    </section>
+    <section id="answers"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

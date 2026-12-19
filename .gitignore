@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local session data & media (never commit recordings or transcripts)
+data/
+sessions/
+*.mkv
+*.mp4
+*.mov
+*.wav
+*.flac
+*.sqlite
+*.sqlite3
+scored_workbook.xlsx
+spikes/phase0/out/
+
+# Secrets & local config
+.env
+config.toml
+*.key
+*.pem
+
+# macOS / Windows
+.DS_Store
+Thumbs.db

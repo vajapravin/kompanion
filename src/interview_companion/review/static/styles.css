@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #0f172a; color: #f8fafc; flex-wrap: wrap; gap: 10px; }
+header h1 { margin: 0; font-size: 1.1rem; }
+#session-picker-wrap { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+select, .btn { padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; text-decoration: none; font-size: 0.85rem; cursor: pointer; }
+.banner { background: #fef3c7; border-bottom: 1px solid #f59e0b; padding: 8px 20px; font-size: 0.85rem; }
+main { max-width: 1024px; margin: 16px auto; padding: 0 16px 40px; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 14px; }
+.hidden { display: none; }
+video { width: 100%; max-height: 360px; border-radius: 6px; background: #000; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.88rem; }
+th, td { border: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; }
+.score-pill { float: right; font-weight: 700; color: #1d4ed8; }
+.flag { color: #b45309; font-weight: 600; font-size: 0.8rem; }
+.warn { background: #fee2e2; border: 1px solid #ef4444; padding: 8px; border-radius: 6px; margin: 8px 0; }
+.meta { color: #475569; font-size: 0.85rem; }
+pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 6px; overflow-x: auto; max-height: 320px; font-size: 0.8rem; }
+.human-row { margin-top: 10px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.human-row input[type=number] { width: 70px; padding: 4px; }
